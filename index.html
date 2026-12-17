@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>YourCompany IT Consulting | Technology Advice That Moves Your Business Forward</title>
+  <meta name="description" content="IT consulting for small and mid-sized businesses: cloud, cybersecurity, software development and digital strategy.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a href="#top" class="brand">Your<span>Company</span></a>
+    <button class="menu-btn" aria-label="Toggle menu" onclick="document.body.classList.toggle('open')">☰</button>
+    <nav>
+      <a href="#services">Services</a>
+      <a href="#process">How we work</a>
+      <a href="#about">About</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact" class="btn small">Book a consultation</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap">
+      <p class="eyebrow">IT Consulting &amp; Digital Strategy</p>
+      <h1>Technology decisions you can <em>trust</em>.</h1>
+      <p class="lead">We help businesses choose, build and secure the right technology, without the jargon or the runaround.</p>
+      <div class="cta">
+        <a href="#contact" class="btn">Book a free 30-minute call</a>
+        <a href="#services" class="btn ghost">See our services</a>
+      </div>
+      <ul class="stats">
+        <li><strong>10+</strong> years experience</li>
+        <li><strong>50+</strong> clients served</li>
+        <li><strong>24h</strong> response time</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="services" class="section">
+    <div class="wrap">
+      <h2>What we do</h2>
+      <p class="sub">Practical expertise across the areas that matter most.</p>
+      <div class="grid">
+        <article class="card"><div class="icon">☁️</div><h3>Cloud &amp; Migration</h3><p>Move to AWS, Azure or Google Cloud safely, and cut hosting costs along the way.</p></article>
+        <article class="card"><div class="icon">🔒</div><h3>Cybersecurity</h3><p>Risk assessments, policy, staff training and incident readiness to protect your data.</p></article>
+        <article class="card"><div class="icon">💻</div><h3>Software Development</h3><p>Custom web and mobile applications, integrations and automation built to last.</p></article>
+        <article class="card"><div class="icon">📊</div><h3>Data &amp; Analytics</h3><p>Turn scattered data into dashboards and insights your team will actually use.</p></article>
+        <article class="card"><div class="icon">🧭</div><h3>IT Strategy</h3><p>Roadmaps, vendor selection and budgeting aligned with your business goals.</p></article>
+        <article class="card"><div class="icon">🛠️</div><h3>Managed Support</h3><p>Dependable help-desk and infrastructure support so your team stays productive.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="process" class="section alt">
+    <div class="wrap">
+      <h2>How we work</h2>
+      <div class="steps">
+        <div><span>1</span><h3>Discover</h3><p>We listen, review your systems and understand your goals.</p></div>
+        <div><span>2</span><h3>Plan</h3><p>You get a clear, costed roadmap with priorities.</p></div>
+        <div><span>3</span><h3>Deliver</h3><p>We implement with regular updates and no surprises.</p></div>
+        <div><span>4</span><h3>Support</h3><p>We train your team and stay available as you grow.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="section">
+    <div class="wrap two">
+      <div>
+        <h2>About us</h2>
+        <p>YourCompany is a team of experienced technology consultants who believe good IT should be simple, secure and cost-effective. We work with businesses across industries as an extension of your own team.</p>
+        <p>Replace this paragraph with your story, certifications and the values that set you apart.</p>
+      </div>
+      <ul class="checks">
+        <li>Vendor-neutral advice</li>
+        <li>Transparent, fixed-scope pricing</li>
+        <li>Plain-English communication</li>
+        <li>Security-first approach</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="faq" class="section alt">
+    <div class="wrap narrow">
+      <h2>Frequently asked questions</h2>
+      <details><summary>Who do you work with?</summary><p>Small and mid-sized businesses, non-profits and start-ups.</p></details>
+      <details><summary>How much does a consultation cost?</summary><p>The first 30-minute call is free. Projects are quoted after discovery.</p></details>
+      <details><summary>Do you work remotely?</summary><p>Yes. We work remotely and on-site when needed.</p></details>
+    </div>
+  </section>
+
+  <section id="contact" class="section contact">
+    <div class="wrap two">
+      <div>
+        <h2>Let's talk</h2>
+        <p>Tell us about your project and we'll reply within one business day.</p>
+        <p><strong>Email:</strong> <a href="mailto:hello@yourcompany.com">hello@yourcompany.com</a><br>
+           <strong>Phone:</strong> +1 (000) 000-0000<br>
+           <strong>Location:</strong> Your City, Your Country</p>
+      </div>
+      <!-- Free form backend: sign up at formspree.io, replace YOUR_FORM_ID -->
+      <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+        <label>Name<input name="name" required></label>
+        <label>Email<input type="email" name="email" required></label>
+        <label>How can we help?<textarea name="message" rows="4" required></textarea></label>
+        <button class="btn" type="submit">Send message</button>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">© <span id="yr"></span> YourCompany IT Consulting. All rights reserved.</div>
+</footer>
+<script>document.getElementById('yr').textContent = new Date().getFullYear();</script>
+</body>
+</html>
